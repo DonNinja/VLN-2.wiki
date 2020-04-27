@@ -12,7 +12,7 @@ Settum upp google drive folder, fórum í discord serverinn og hlóðum niður �
 Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagreiningaskýrslu.
 
 ### Vignir:
-**Insert text here**
+Vann í kröfulista og notkunartilvikum.
 
 ### Yngvi:
 Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í wireframe.
