@@ -9,7 +9,7 @@
 Settum upp google drive folder, fórum í discord serverinn og hlóðum niður því sem við þurfum fyrir verkefnið.
 
 ### Maggi:
-Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagreiningaskýrslu.
+Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagreiningaskýrslu. Vann í Kröfulista, notkunartilvikum og skýrslu.
 
 ### Vignir:
 Vann í kröfulista og notkunartilvikum.
