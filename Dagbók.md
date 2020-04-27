@@ -6,7 +6,7 @@
 ## 27.04.2020
 
 ### Maggi:
-**Insert text here**
+Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagreiningaskýrslu.
 
 ### Vignir:
 **Insert text here**
