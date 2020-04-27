@@ -12,4 +12,4 @@
 **Insert text here**
 
 ### Yngvi:
-**Insert text here**
+Settum upp google drive folder, fórum í discord serverinn og hlóðum niður því sem við þurfum fyrir verkefnið. (10:02)
