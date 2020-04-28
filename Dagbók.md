@@ -21,10 +21,10 @@ Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í w
 ## 28.04.2020
 
 ### Maggi:
-** text **
+**text**
 
 ### Vignir:
-** text **
+**text**
 
 ### Yngvi:
-** text **
+**text**
