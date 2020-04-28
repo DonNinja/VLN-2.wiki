@@ -30,7 +30,8 @@ Byrjaði 8:50, hætti
 
 
 ### Vignir:
-**text**
+Byrjaði 8:50, hætti 16:54
+Hélt áfram með skýrsluna og tók 2 viðtöl
 
 ### Yngvi:
 Byrjaði kl. 8:30
