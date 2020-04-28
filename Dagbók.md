@@ -15,4 +15,16 @@ Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagrein
 Vann í kröfulista og notkunartilvikum.
 
 ### Yngvi:
-Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í wireframe.
+Byrjaði kl. 8:30
+Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í wireframe. Hætti kl. 17:00
+
+## 28.04.2020
+
+### Maggi:
+** text **
+
+### Vignir:
+** text **
+
+### Yngvi:
+** text **
