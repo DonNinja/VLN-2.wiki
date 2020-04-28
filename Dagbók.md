@@ -9,6 +9,7 @@
 Settum upp google drive folder, fórum í discord serverinn og hlóðum niður því sem við þurfum fyrir verkefnið.
 
 ### Maggi:
+Byrjaði 8:30, hætti 17:30
 Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagreiningaskýrslu. Vann í Kröfulista, notkunartilvikum og skýrslu.
 
 ### Vignir:
@@ -21,7 +22,8 @@ Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í w
 ## 28.04.2020
 
 ### Maggi:
-**text**
+Byrjaði 8:50, hætti
+
 
 ### Vignir:
 **text**
