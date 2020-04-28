@@ -35,4 +35,5 @@ Byrjaði 8:50, hætti 16:54
 Hélt áfram með skýrsluna og tók 2 viðtöl
 
 ### Yngvi:
-Byrjaði kl. 8:30
+Byrjaði kl. 8:30, hætti ~17:00
+Kláraði fyrsta wireframe og uppfærði það síðan eftir viðtölin í samræmi við kvartanir
