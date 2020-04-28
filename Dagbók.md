@@ -1,6 +1,6 @@
 # Þetta er Dagbókin okkar
 ***
-> Formattið er svona: Fyrst kemur dagsetning, síðan skrifar hver við sitt nafn hvað hann gerði þann dag og hvenær hann hætti.
+> Formattið er svona: Fyrst kemur dagsetning, síðan skrifar hver við sitt nafn hvenær hann byrjaði, hvað hann gerði þann dag og hvenær hann hætti.
 ***
 
 ## 27.04.2020
