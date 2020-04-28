@@ -26,7 +26,8 @@ Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í w
 ## 28.04.2020
 
 ### Maggi:
-Byrjaði 8:50, hætti
+Byrjaði 8:50, hætti 16:55
+Skrifaði skýrslu, bætti við kröfum og ritaði 2 viðtöl
 
 
 ### Vignir:
