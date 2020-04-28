@@ -1,7 +1,9 @@
-# Þetta er Dagbókin okkar
+# Þetta er Dagbókin okkar Magga, Vignis og Yngva
 ***
 > Formattið er svona: Fyrst kemur dagsetning, síðan skrifar hver við sitt nafn hvenær hann byrjaði, hvað hann gerði þann dag og hvenær hann hætti.
 ***
+
+# Byrjun verkefnisins
 
 ## 27.04.2020
 
@@ -18,6 +20,8 @@ Vann í kröfulista og notkunartilvikum.
 ### Yngvi:
 Byrjaði kl. 8:30
 Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í wireframe. Hætti kl. 17:00
+
+# Titill
 
 ## 28.04.2020
 
