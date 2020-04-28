@@ -27,4 +27,4 @@ Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í w
 **text**
 
 ### Yngvi:
-**text**
+Byrjaði kl. 8:30
