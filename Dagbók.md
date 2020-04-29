@@ -37,3 +37,18 @@ Hélt áfram með skýrsluna og tók 2 viðtöl
 ### Yngvi:
 Byrjaði kl. 8:30, hætti ~17:00
 Kláraði fyrsta wireframe og uppfærði það síðan eftir viðtölin í samræmi við kvartanir
+
+
+## 29.04.2020
+
+### Maggi:
+Byrjaði 8:30, hætti **
+**text**
+
+
+### Vignir:
+Byrjaði **, hætti **
+**text**
+### Yngvi:
+Byrjaði **, hætti **
+**text**
