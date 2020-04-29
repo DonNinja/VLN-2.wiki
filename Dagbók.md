@@ -54,7 +54,7 @@ Byrjaði 8:30, hætti **
 **text**
 
 
-## 30.05.2020
+## 30.04.2020
 
 ### Maggi:
 Byrjaði 8:30, hætti **
