@@ -47,7 +47,8 @@ Kláraði skýrslu, tók tvö viðtöl og ritaði eitt
 
 
 ### Vignir:
-Byrjaði **, hætti **
+Byrjaði 8:30, hætti 16:50
+Tók viðtal og byrjaði undirbúning klasaritsins
 **text**
 ### Yngvi:
 Byrjaði 8:30, hætti 16:21
