@@ -42,8 +42,8 @@ Kláraði fyrsta wireframe og uppfærði það síðan eftir viðtölin í samr�
 ## 29.04.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 16:50
+Kláraði skýrslu, tók tvö viðtöl og ritaði eitt
 
 
 ### Vignir:
