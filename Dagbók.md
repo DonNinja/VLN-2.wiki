@@ -50,8 +50,8 @@ Byrjaði 8:30, hætti **
 Byrjaði **, hætti **
 **text**
 ### Yngvi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 16:21
+Uppfærði wireframe-ið og hjálpaði við að klára skýrsluna.
 
 
 ## 30.04.2020
