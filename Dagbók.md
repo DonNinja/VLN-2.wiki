@@ -64,8 +64,8 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 10:20, hætti 18:10
+Bjó til klasarit og störurit, fiktaði í skýrslu.
 
 
 ### Yngvi:
