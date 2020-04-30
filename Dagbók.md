@@ -69,8 +69,8 @@ Bjó til klasarit og stöðurit, fiktaði í skýrslu.
 
 
 ### Yngvi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 17:20
+Vann í millihönnun, navigation diagram og byrjaði á stöðuritinu.
 
 
 ## 01.05.2020
