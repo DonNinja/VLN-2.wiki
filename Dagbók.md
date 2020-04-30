@@ -65,7 +65,7 @@ Vann í millihönnun og skrifaði skýrslu
 
 ### Vignir:
 Byrjaði 10:20, hætti 18:10
-Bjó til klasarit og stöðurit, fiktaði í skýrslu.
+Bjó til klasarit og runurit, fiktaði í skýrslu.
 
 
 ### Yngvi:
