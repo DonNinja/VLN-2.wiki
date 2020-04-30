@@ -49,7 +49,8 @@ Kláraði skýrslu, tók tvö viðtöl og ritaði eitt
 ### Vignir:
 Byrjaði 8:30, hætti 16:50
 Tók viðtal og byrjaði undirbúning klasaritsins
-**text**
+
+
 ### Yngvi:
 Byrjaði 8:30, hætti 16:21
 Uppfærði wireframe-ið og hjálpaði við að klára skýrsluna.
@@ -65,8 +66,10 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
-Byrjaði **, hætti **
+Byrjaði 8:30, hætti **
 **text**
 
 
@@ -80,6 +83,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -95,6 +100,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -110,6 +117,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -125,6 +134,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -140,6 +151,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -155,6 +168,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -170,6 +185,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -185,6 +202,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -200,6 +219,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -215,6 +236,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -230,6 +253,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -245,6 +270,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -260,6 +287,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -275,6 +304,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
@@ -290,6 +321,8 @@ Byrjaði 8:30, hætti **
 ### Vignir:
 Byrjaði **, hætti **
 **text**
+
+
 ### Yngvi:
 Byrjaði **, hætti **
 **text**
