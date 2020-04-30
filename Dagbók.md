@@ -59,13 +59,13 @@ Uppfærði wireframe-ið og hjálpaði við að klára skýrsluna.
 ## 30.04.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 18:10
+Vann í millihönnun og skrifaði skýrslu
 
 
 ### Vignir:
 Byrjaði 10:20, hætti 18:10
-Bjó til klasarit og störurit, fiktaði í skýrslu.
+Bjó til klasarit og stöðurit, fiktaði í skýrslu.
 
 
 ### Yngvi:
