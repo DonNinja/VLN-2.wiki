@@ -21,8 +21,6 @@ Vann í kröfulista og notkunartilvikum.
 Byrjaði kl. 8:30
 Skrifaði niður notendahópa og upplýsingar þeirra og byrjaði að vinna í wireframe. Hætti kl. 17:00
 
-# Titill
-
 ## 28.04.2020
 
 ### Maggi:
