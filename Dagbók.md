@@ -76,7 +76,7 @@ Vann í millihönnun, navigation diagram og byrjaði á stöðuritinu.
 ## 01.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 13:08, hætti **
 **text**
 
 
