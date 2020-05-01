@@ -79,8 +79,9 @@ Vann í skýrslunni og tók 3 viðtöl.
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 09:20, hætti 15:37
+Vann í skýrslunni og tók 1 viðtal.
+
 
 
 ### Yngvi:
