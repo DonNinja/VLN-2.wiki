@@ -84,8 +84,8 @@ Byrjaði **, hætti **
 
 
 ### Yngvi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 15:36
+Kláraði hönnunina og kláraði líka stöðuritið
 
 
 ## 02.05.2020
