@@ -126,8 +126,8 @@ Byrjaði **, hætti **
 ## 04.05.2020
 
 ### Maggi:
-Byrjaði 8:48, hætti **
-**text**
+Byrjaði 8:48, hætti 16:51
+Setti upp db, admin og models með Vigni
 
 
 ### Vignir:
