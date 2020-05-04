@@ -126,13 +126,17 @@ Byrjaði **, hætti **
 ## 04.05.2020
 
 ### Maggi:
-Byrjaði 8:48, hætti 16:51
-Setti upp db, admin og models með Vigni
-
+Byrjaði 8:48, hætti **
+**text**
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:30, hætti 16:00
+Setti upp Models: Manufacturer, Histories, Filterer, Product, Account
+Setti upp database
+Setti upp edit Manufacturer i admin db
+Setti upp manufacturer síðu sem tekur gögn úr database
+
+
 
 
 ### Yngvi:
