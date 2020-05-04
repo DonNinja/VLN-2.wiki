@@ -136,8 +136,8 @@ Byrjaði **, hætti **
 
 
 ### Yngvi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 16:00
+Vann í að setja upp PyCharm og base.html. Komst langt með header.
 
 
 ## 05.05.2020
