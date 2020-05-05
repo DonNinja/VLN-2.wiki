@@ -152,8 +152,11 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:30, hætti 16:30
+Setti upp síðu til að skoða ákveðið product og manufacturer
+product síðu með öllum products
+manufacturer síðu með öllum manufacturers
+Setti upp filter fyrir products
 
 
 ### Yngvi:
