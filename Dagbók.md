@@ -147,8 +147,8 @@ Vann í að setja upp PyCharm og base.html. Komst langt með header.
 ## 05.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 16:30
+vann í templates fyrir manufacturer of products.
 
 
 ### Vignir:
@@ -167,7 +167,7 @@ Vann í base html file-inu og bjó til sidebar.
 ## 06.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 9:00, hætti **
 **text**
 
 
