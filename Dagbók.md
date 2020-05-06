@@ -167,8 +167,8 @@ Vann í base html file-inu og bjó til sidebar.
 ## 06.05.2020
 
 ### Maggi:
-Byrjaði 9:00, hætti **
-**text**
+Byrjaði 9:00, hætti 18:10 (skrapp frá milli 11:00 - 13:30)
+Vann í search bar og authentication
 
 
 ### Vignir:
