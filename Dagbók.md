@@ -172,7 +172,9 @@ Byrjaði 9:00, hætti **
 
 
 ### Vignir:
-Byrjaði 09:00, hætti **
+Byrjaði 09:00, hætti 18:00
+Create Account loggar þig inn og linkar accountin við prófile
+Search bar enabled
 **text**
 
 
