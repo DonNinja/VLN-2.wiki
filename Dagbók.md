@@ -172,7 +172,7 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
+Byrjaði 09:00, hætti **
 **text**
 
 
