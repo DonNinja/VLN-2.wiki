@@ -177,8 +177,8 @@ Byrjaði 09:00, hætti **
 
 
 ### Yngvi:
-Byrjaði 08:30, hætti **
-**text**
+Byrjaði 08:30, hætti 16:55
+Vann meira í UI hlutum. Ekki mikið að segja.
 
 
 ## 07.05.2020
