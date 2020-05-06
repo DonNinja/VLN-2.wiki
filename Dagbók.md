@@ -160,8 +160,8 @@ Setti upp filter fyrir products
 
 
 ### Yngvi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 16:00
+Vann í base html file-inu og bjó til sidebar.
 
 
 ## 06.05.2020
