@@ -198,8 +198,8 @@ kláraði serch bar.
 
 
 ### Yngvi:
-Byrjaði 08:45, hætti **
-**text**
+Byrjaði 08:45, hætti 17:40
+Hélt áfram með hönnun. Alltaf hægt að fullkomna hana.
 
 
 ## 08.05.2020
