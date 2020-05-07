@@ -191,8 +191,9 @@ Byrjaði 9:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 9:30, hætti 17:40
+Bjó til cart, linkaði við account, add to cart functionality
+
 
 
 ### Yngvi:
