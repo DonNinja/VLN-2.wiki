@@ -175,7 +175,6 @@ Vann í search bar og authentication
 Byrjaði 09:00, hætti 18:00
 Create Account loggar þig inn og linkar accountin við prófile
 Search bar enabled
-**text**
 
 
 ### Yngvi:
@@ -199,7 +198,7 @@ kláraði serch bar.
 
 ### Yngvi:
 Byrjaði 08:45, hætti 17:40
-Hélt áfram með hönnun. Alltaf hægt að fullkomna hana.
+Hélt áfram með hönnun. Aldrei hægt að fullkomna hana.
 
 
 ## 08.05.2020
