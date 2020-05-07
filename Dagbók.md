@@ -186,7 +186,7 @@ Vann meira í UI hlutum. Ekki mikið að segja.
 ## 07.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 9:30, hætti **
 **text**
 
 
