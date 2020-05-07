@@ -186,8 +186,8 @@ Vann meira í UI hlutum. Ekki mikið að segja.
 ## 07.05.2020
 
 ### Maggi:
-Byrjaði 9:30, hætti **
-**text**
+Byrjaði 9:30, hætti 17:40
+kláraði search bar, vann í search history, templates, profile og byrjaði á edit profile.
 
 
 ### Vignir:
