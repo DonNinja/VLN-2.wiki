@@ -204,7 +204,7 @@ Hélt áfram með hönnun. Aldrei hægt að fullkomna hana.
 ## 08.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 8:46, hætti **
 **text**
 
 
