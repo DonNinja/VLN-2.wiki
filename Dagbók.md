@@ -204,9 +204,8 @@ Hélt áfram með hönnun. Aldrei hægt að fullkomna hana.
 ## 08.05.2020
 
 ### Maggi:
-Byrjaði 8:46, hætti **
-**text**
-
+Byrjaði 8:46, hætti 17:01
+Kláraði edit profile functionality (change image, change username), byrjaði að vinna í reviews.
 
 ### Vignir:
 Byrjaði **, hætti **
