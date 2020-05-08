@@ -208,8 +208,8 @@ Byrjaði 8:46, hætti 17:01
 Kláraði edit profile functionality (change image, change username), byrjaði að vinna í reviews.
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:46, hætti 17:04
+Bætti við product filters, aðstoðaði með edit profile
 
 
 ### Yngvi:
