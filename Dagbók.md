@@ -213,8 +213,8 @@ Bætti við product filters, aðstoðaði með edit profile
 
 
 ### Yngvi:
-Byrjaði 08:40, hætti **
-**text**
+Byrjaði 08:40, hætti 17:40
+Alltaf að vinna í UI, hjálpaði líka aðeins með search functionality. Bætti við success alerts fyrir að bæta við og taka úr cart.
 
 
 ## 09.05.2020
