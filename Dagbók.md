@@ -225,8 +225,9 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+### Vignir:
+Byrjaði 8:46, hætti 17:00
+Update main cart page, create write review form og page
 
 
 ### Yngvi:
