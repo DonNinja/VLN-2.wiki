@@ -264,8 +264,8 @@ Byrjaði **, hætti **
 
 
 ### Yngvi:
-Byrjaði **, hætti **
-**text**
+Byrjaði 08;45, hætti 16:45
+Vann meira í UI og lagaði hlut sem ég skemmdi.
 
 
 ## 12.05.2020
