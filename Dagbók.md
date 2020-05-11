@@ -255,8 +255,8 @@ Byrjaði **, hætti **
 ## 11.05.2020
 
 ### Maggi:
-Byrjaði 9:23, hætti **
-**text**
+Byrjaði 9:23, hætti 17:00
+Kláraði reviews og byrjaði að vinna í hluta af cart
 
 
 ### Vignir:
