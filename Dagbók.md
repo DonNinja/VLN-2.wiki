@@ -254,7 +254,7 @@ Byrjaði **, hætti **
 ## 11.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 9:23, hætti **
 **text**
 
 
