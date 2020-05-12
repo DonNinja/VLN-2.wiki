@@ -276,8 +276,8 @@ Byrjaði 8:45, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:40, hætti 17:30
+created product sorting, vann í drop down sorting
 
 
 ### Yngvi:
