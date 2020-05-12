@@ -271,8 +271,8 @@ Vann meira í UI og lagaði hlut sem ég skemmdi.
 ## 12.05.2020
 
 ### Maggi:
-Byrjaði 8:45, hætti **
-**text**
+Byrjaði 8:45, hætti 17:33 (skrapp frá milli 12:30 og 13:30)
+vann í functionality í cart og filter.
 
 
 ### Vignir:
