@@ -272,7 +272,7 @@ Vann meira í UI og lagaði hlut sem ég skemmdi.
 ## 12.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 8:45, hætti **
 **text**
 
 
