@@ -225,7 +225,6 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-### Vignir:
 Byrjaði 8:46, hætti 17:00
 Update main cart page, create write review form og page
 
@@ -260,8 +259,8 @@ Kláraði reviews og byrjaði að vinna í hluta af cart
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 9:23, hætti 17:00
+Setti upp order cart functionality
 
 
 ### Yngvi:
