@@ -282,7 +282,7 @@ Byrjaði **, hætti **
 
 
 ### Yngvi:
-Byrjaði **, hætti **
+Byrjaði 09:07, hætti **
 **text**
 
 
