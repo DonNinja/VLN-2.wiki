@@ -288,8 +288,8 @@ Vann meira í UI, það eina sem ég geri.
 ## 13.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 17:28
+Updateaði profile, vann í cart, bug fixes og login restrictions með vigni.
 
 
 ### Vignir:
