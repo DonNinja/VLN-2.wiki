@@ -298,8 +298,8 @@ updateaði rewiew, vann í ýmsum bug fixum með magga
 
 
 ### Yngvi:
-Byrjaði 11:00, hætti **
-**text**
+Byrjaði 11:00, hætti 19:05
+Vann í UI. Ótrúlegt, ég veit.
 
 
 ## 14.05.2020
