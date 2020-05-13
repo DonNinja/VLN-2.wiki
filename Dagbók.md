@@ -293,8 +293,8 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:40, hætti 17:10
+updateaði rewiew, vann í ýmsum bug fixum með magga
 
 
 ### Yngvi:
