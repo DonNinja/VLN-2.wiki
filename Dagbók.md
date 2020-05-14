@@ -305,8 +305,8 @@ Vann í UI. Ótrúlegt, ég veit.
 ## 14.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
-**text**
+Byrjaði 8:30, hætti 18:42
+bætti við vörum, bætti við delete search history, vann í register og bug fixes
 
 
 ### Vignir:
