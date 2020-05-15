@@ -15,6 +15,7 @@ Byrjaði 8:30, hætti 17:30
 Sett up google docs og sheets og byrjað á öllu nauðsynlegu fyrir þarfagreiningaskýrslu. Vann í Kröfulista, notkunartilvikum og skýrslu.
 
 ### Vignir:
+Byrjaði 8:30, hætti 17:30
 Vann í kröfulista og notkunartilvikum.
 
 ### Yngvi:
