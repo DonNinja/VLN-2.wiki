@@ -323,7 +323,7 @@ Vann ennþá meira í UI, eins og alltaf.
 
 ### Maggi:
 Byrjaði 8:30, hætti **
-**text**
+Vann í ýmsum bugfixes, error handlings tók upp video og editaði myndbandskynningu.
 
 
 ### Vignir:
