@@ -310,8 +310,8 @@ bætti við vörum, bætti við delete search history, vann í register og bug f
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:30, hætti 18:42
+bætti við vörum, aðstoðaði magga og bug fixes td sortting og dropdonw
 
 
 ### Yngvi:
