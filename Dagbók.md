@@ -327,8 +327,8 @@ Byrjaði 8:30, hætti **
 
 
 ### Vignir:
-Byrjaði **, hætti **
-**text**
+Byrjaði 8:30, hætti 8:30
+Bugfix, bætti við mutiple image á hvert product, (nýr model klasi) tók upp video
 
 
 ### Yngvi:
