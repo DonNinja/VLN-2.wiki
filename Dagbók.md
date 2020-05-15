@@ -322,7 +322,7 @@ Vann ennþá meira í UI, eins og alltaf.
 ## 15.05.2020
 
 ### Maggi:
-Byrjaði 8:30, hætti **
+Byrjaði 8:30, hætti 21:46
 Vann í ýmsum bugfixes, error handlings tók upp video og editaði myndbandskynningu.
 
 
