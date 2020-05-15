@@ -332,5 +332,5 @@ Bugfix, bætti við mutiple image á hvert product, (nýr model klasi) tók upp 
 
 
 ### Yngvi:
-Byrjaði 08:50, hætti **
-**text**
+Byrjaði 08:50, hætti 21:41
+Kláraði design, tók up myndband og hjálpaði við klár á verkefninu.
